@@ -1,6 +1,6 @@
 cask "virustotal" do
-  version "1.5.3"
-  sha256 "1213138b678d54f000c8796c9a348a978f0f9eec7387fb8e41a2d87752cbd7c6"
+  version "1.5.4"
+  sha256 "be6a482415ba5194bd4e91f6de3b7e74e85b5a78dfd4489c00bb344163eb048d"
 
   url "https://github.com/Jerry23011/VirusTotal-macOS/releases/download/#{version}/VirusTotal.dmg"
   name "VirusTotal for macOS"
